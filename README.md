@@ -14,6 +14,9 @@ Exploratory data analysis of 2022 US flight delays, cancellations, and weather i
 
 3. Wind gusts of 10mph or higher consistently increased the average departure delay at both airports.
 
+   <img width="800" height="500" alt="bar_plot" src="https://github.com/user-attachments/assets/8634de8d-5b0b-4928-a601-19f9226c747e" />
+
+
 
  Notebook - notebook.ipynb
  Datasets - flights2022.csv,flights_weather2022.csv
