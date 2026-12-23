@@ -1,7 +1,7 @@
 # Flight delays and cancellations EDA
 Exploratory data analysis of 2022 US flight delays, cancellations, and weather impacts using Python, pandas, matplotlib, and seaborn.
 
-#Key findings
+# Key findings
 1. Most cancelled Route : [SEA-LAX] is the route that had the most flight cancellations.
 
  <img width="800" height="500" alt="Canceled Flights by Route" src="https://github.com/user-attachments/assets/45566455-88b7-4a38-92be-862c84b94ba7" />
