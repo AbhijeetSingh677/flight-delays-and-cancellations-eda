@@ -1,4 +1,4 @@
-# flight-delays-and-cancellations-eda
+# Flight delays and cancellations EDA
 Exploratory data analysis of 2022 US flight delays, cancellations, and weather impacts using Python, pandas, matplotlib, and seaborn.
 
 #Key findings
@@ -19,5 +19,7 @@ Exploratory data analysis of 2022 US flight delays, cancellations, and weather i
 
 
  Notebook - notebook.ipynb
- Datasets - flights2022.csv,flights_weather2022.csv
- Tools & Libraries - Python, pandas, seaborn,matplotlib
+ 
+ Datasets - flights2022.csv, flights_weather2022.csv
+ 
+ Tools & Libraries - Python, pandas, seaborn, matplotlib
