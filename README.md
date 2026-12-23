@@ -8,11 +8,11 @@ Exploratory data analysis of 2022 US flight delays, cancellations, and weather i
 
 
 
-3. Airline with the longest departure delay: JetBlue Airways passengers experienced the highest delay on average.
+2. Airline with the longest departure delay: JetBlue Airways passengers experienced the highest delay on average.
 
    <img width="800" height="500" alt="Dep Delay by  Airline" src="https://github.com/user-attachments/assets/f8d30d71-a69b-4c18-9125-bb2324fc2cf7" />
 
-5. Wind gusts of 10mph or higher consistently increased the average departure delay at both airports.
+3. Wind gusts of 10mph or higher consistently increased the average departure delay at both airports.
 
 
  Notebook - notebook.ipynb
